@@ -1,0 +1,108 @@
+h1 {
+  text-align: center;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: white;
+  color: black;
+  font-family: sans-serif;
+}
+
+ #drum-machine {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(119,119,125,1) 0%, rgba(106,106,115,0) 50%, rgba(104,104,113,1) 100%);
+  padding: 30px;
+  border-radius: 15px;
+  width: fit-content;
+}
+
+#left-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#pad-bank {
+  display: grid;
+  grid-template-columns: repeat(3, 75px);
+  grid-template-rows: repeat(3, 75px);
+  gap: 10px;
+}
+  
+.drum-pad {
+  height: 75px;
+  width: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+  font-weight: bold;
+  background-color: tan;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.1s ease;
+}
+
+.drum-pad:active {
+  transform: scale(0.95);
+}
+
+  #display {
+  background-color: black;
+  height: 50px;
+  width: 200px;
+  color: white;
+  font-size: 24px;
+  text-align: center;
+  border: 3px solid darkgray;
+  box-sizing: border-box;
+  margin-top: 20px;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 4px 8px;
+  line-height: 50px;
+}
+
+  #heater-1 {
+    border-radius: 50% 0 25% 0;
+    background-color: #FFD500;
+  }
+  #heater-2 {
+    border-radius: 0 0 25% 25%;
+    background-color:  #009B48;
+  }
+  #heater-3 {
+    border-radius: 0 50% 0 25%;
+    background-color: #FF5900;
+  }
+  #heater-4 {
+    border-radius: 0 25% 25% 0;
+    background-color: #B90000;
+  }
+  #clap {
+    border-radius: 25% 25% 25% 25%;
+    background-color: #FFFFFF;
+  }
+  #open-hh {
+    border-radius: 25% 0 0 25%;
+    background-color: #0045AD;
+  }
+  #kick-n-hat {
+    border-radius: 0 25% 0 50%;
+    background-color: #0045AD;
+  }
+  #kick {
+    border-radius: 25% 25% 0 0;
+    background-color: #FFD500;
+  }
+  #closed-hh {
+    border-radius: 25% 0 50% 0;
+    background-color: #009B48;
+  }
